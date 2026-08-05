@@ -1,0 +1,6 @@
+{
+  "name": "SheSaathi AI",
+  "description": "A safe, supportive AI companion and guide for women — listen, understand, comfort, and guide.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
